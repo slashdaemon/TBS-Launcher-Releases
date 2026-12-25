@@ -42,8 +42,8 @@ app up to date to keep playing.
 
 ## Good to know
 
-- **Camera, screen share, voice:** open the StreamCraft menu in game with the **'** key (or the
-  on-screen keyboard). Android asks for camera, microphone and screen-recording permission the
+- **Camera, screen share, voice:** tap **Live** on the right edge in game (or press **'** on a
+  keyboard) to open the StreamCraft menu. **Mic** mutes and unmutes you. Android asks for camera, microphone and screen-recording permission the
   first time you use each.
 - **Headphones** help: the device speaker can be picked up by the microphone.
 - **Need the full launcher?** Settings → Launcher → *Show all launcher features* brings back game

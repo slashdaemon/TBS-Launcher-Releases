@@ -16,6 +16,7 @@ The launcher offers later updates by itself.
 
 | Launcher | Minecraft | StreamCraft |
 |---|---|---|
+| 0.3.1 | 26.3 | 0.47.0 |
 | 0.3.0 | 26.3 | 0.47.0 |
 | 0.2.0 | 26.2 (can't join The Block Survival any more) | 0.30.0 |
 
